@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
 import { Edit2, Trash2, Search, Filter } from 'lucide-react';
-import { Customer } from '../types';
+import type { Customer } from '../types/Customer';
 
 interface AllCustomersTableProps {
   customers: Customer[];

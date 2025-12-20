@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { Users, TrendingUp } from 'lucide-react';
-import { Customer } from '../types';
+import type{ Customer } from '../types/Customer';
 
 interface StatisticsCardsProps {
   totalCustomers: number;

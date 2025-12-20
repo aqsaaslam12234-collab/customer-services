@@ -7,7 +7,8 @@ import TopCustomersTable from './components/TopCustomersTable';
 import CustomerForm from './components/CustomerForm';
 import AllCustomersTable from './components/AllCustomersTable';
 import Footer from './components/Footer';
-import { Customer, CustomerFormData } from './types';
+import type{ Customer } from './types/Customer';
+import type { CustomerFormData } from './types/CustomerFormData';
 
 const INITIAL_CUSTOMERS: Customer[] = [
   { id: '1', name: 'Alexander Wright', email: 'alex@quantum.io', phone: '+1 415-555-0123', company: 'Quantum Tech', totalPurchases: 15450 },

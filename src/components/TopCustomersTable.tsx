@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { TrendingUp, RefreshCw } from 'lucide-react';
-import type{ Customer } from '../types';
+import type{ Customer } from '../types/Customer';
 
 interface TopCustomersTableProps {
   customers: Customer[];

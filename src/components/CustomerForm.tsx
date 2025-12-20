@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { Plus, Edit2, XCircle } from 'lucide-react';
-import { CustomerFormData } from '../types';
+import type { CustomerFormData } from '../types/CustomerFormData';
 
 interface CustomerFormProps {
   formData: CustomerFormData;
